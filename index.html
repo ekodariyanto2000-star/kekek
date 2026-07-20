@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keysa | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --yellow:#FFD93D;
+    --pink:#FF5D8F;
+    --blue:#4D96FF;
+    --green:#72F2A3;
+    --white:#FFFFFF;
+    --black:#111111;
+}
+
+body{
+    font-family:'Space Grotesk',sans-serif;
+    background:#F7F7F7;
+    color:var(--black);
+}
+
+nav{
+    width:100%;
+    background:var(--yellow);
+    border-bottom:4px solid var(--black);
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+nav .container{
+    max-width:1200px;
+    margin:auto;
+    padding:18px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#000;
+    font-weight:700;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero{
+    min-height:90vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:50px;
+    padding:60px 0;
+}
+
+.hero h1{
+    font-size:68px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.highlight{
+    background:var(--pink);
+    padding:2px 10px;
+    border:4px solid #000;
+}
+
+.photo-box{
+    background:var(--blue);
+    border:4px solid #000;
+    box-shadow:10px 10px 0 #000;
+    height:400px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:130px;
+}
+
+.btn{
+    display:inline-block;
+    background:var(--green);
+    color:#000;
+    text-decoration:none;
+    padding:14px 28px;
+    border:4px solid #000;
+    box-shadow:6px 6px 0 #000;
+    font-weight:700;
+    transition:.15s;
+}
+
+.btn:hover{
+    transform:translate(6px,6px);
+    box-shadow:none;
+}
+
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    font-size:48px;
+    margin-bottom:35px;
+}
+
+.card{
+    background:#fff;
+    border:4px solid #000;
+    box-shadow:8px 8px 0 #000;
+    padding:25px;
+    transition:.2s;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:var(--yellow);
+    border:4px solid #000;
+    box-shadow:6px 6px 0 #000;
+    padding:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:700;
+    transition:.2s;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:var(--pink);
+    border:4px solid #000;
+    box-shadow:8px 8px 0 #000;
+    padding:25px;
+    transition:.2s;
+}
+
+.project h3{
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+.contact{
+    background:var(--blue);
+    border:4px solid #000;
+    box-shadow:10px 10px 0 #000;
+    padding:35px;
+    color:white;
+}
+
+.contact p{
+    margin:12px 0;
+}
+
+footer{
+    text-align:center;
+    padding:35px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.photo-box{
+height:280px;
+font-size:90px;
+}
+
+nav .container{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.section-title{
+font-size:36px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container">
+<div class="logo">KEYSA</div>
+
+<ul>
+<li><a href="#about">Tentang</a></li>
+<li><a href="#skills">Skill</a></li>
+<li><a href="#projects">Proyek</a></li>
+<li><a href="#contact">Kontak</a></li>
+</ul>
+
+</div>
+</nav>
+
+<section class="hero container">
+
+<div>
+
+<h1>Halo!<br>Saya <span class="highlight">Keysa</span></h1>
+
+<p>
+Selamat datang di website portofolio saya.
+Saya memiliki ketertarikan pada dunia desain, pengembangan website,
+serta selalu antusias mempelajari teknologi baru.
+</p>
+
+<a href="#projects" class="btn">Lihat Portofolio</a>
+
+</div>
+
+<div class="photo-box">
+👩‍💻
+</div>
+
+</section>
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">Tentang Saya</h2>
+
+<div class="card">
+<p>
+Saya adalah seseorang yang kreatif, teliti, dan senang belajar hal-hal baru.
+Saya menikmati membuat tampilan website yang menarik, responsif, dan mudah digunakan.
+Dengan semangat belajar yang tinggi, saya terus mengembangkan kemampuan di bidang web development maupun desain UI.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="skills">
+
+<div class="container">
+
+<h2 class="section-title">Skill & Keahlian</h2>
+
+<div class="skills">
+
+<div class="skill">HTML5</div>
+
+<div class="skill">CSS3</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">Responsive Design</div>
+
+<div class="skill">UI/UX Design</div>
+
+<div class="skill">Git & GitHub</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<div class="container">
+
+<h2 class="section-title">Proyek</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Personal Portfolio</h3>
+<p>Website portofolio pribadi dengan desain modern dan responsif.</p>
+</div>
+
+<div class="project">
+<h3>Landing Page</h3>
+<p>Landing page untuk promosi produk menggunakan HTML, CSS, dan JavaScript.</p>
+</div>
+
+<div class="project">
+<h3>To Do App</h3>
+<p>Aplikasi daftar tugas sederhana dengan fitur tambah dan hapus.</p>
+</div>
+
+<div class="project">
+<h3>Dashboard UI</h3>
+<p>Desain dashboard admin dengan konsep minimalis dan mudah digunakan.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2 class="section-title">Kontak</h2>
+
+<div class="contact">
+
+<p><strong>Nama :</strong> Keysa</p>
+<p><strong>Email :</strong> keysa@email.com</p>
+<p><strong>Instagram :</strong> @keysa</p>
+<p><strong>GitHub :</strong> github.com/keysa</p>
+
+<br>
+
+<a href="mailto:keysa@email.com" class="btn">Hubungi Saya</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 • Dibuat oleh <strong>Keysa</strong>
+</footer>
+
+<script>
+const cards=document.querySelectorAll(".card,.skill,.project");
+
+cards.forEach(card=>{
+card.addEventListener("mouseenter",()=>{
+card.style.transform="translate(-6px,-6px)";
+card.style.boxShadow="14px 14px 0 #000";
+});
+
+card.addEventListener("mouseleave",()=>{
+card.style.transform="translate(0px,0px)";
+card.style.boxShadow="";
+});
+});
+
+document.querySelectorAll(".btn").forEach(btn=>{
+btn.addEventListener("mouseover",()=>{
+btn.style.background="#FFD93D";
+});
+
+btn.addEventListener("mouseout",()=>{
+btn.style.background="#72F2A3";
+});
+});
+</script>
+
+</body>
+</html>
